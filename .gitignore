@@ -1,0 +1,29 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+!.env.local.example
+!.env.production.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env.local.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+
+# Node / Next
+node_modules/
+.next/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+*.egg-info/

@@ -1,0 +1,7 @@
+Twiggy + Genie database migrations
+
+Run from the backend directory:
+  alembic upgrade head
+
+The first revision creates all application tables. Dataset seeds are imported automatically by the API lifespan; to import without starting the API:
+  python -m app.bootstrap

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f6f7f1; color: #1c261b; font-family: Arial, Helvetica, sans-serif; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #d8f36a; color: #1c261b; }
+
+.soft-grid { background-image: radial-gradient(rgba(46,109,62,.13) 1px, transparent 1px); background-size: 18px 18px; }
+.hero-glow { background: radial-gradient(ellipse at 75% 30%, rgba(216,243,106,.72), transparent 36%), radial-gradient(ellipse at 10% 100%, rgba(255,116,77,.12), transparent 34%); }
+.line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
